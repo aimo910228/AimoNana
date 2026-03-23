@@ -1,0 +1,2 @@
+# AimoNana
+Aimo's Notebook
